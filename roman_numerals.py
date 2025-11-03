@@ -8,10 +8,17 @@ class TestRomanNumerals(unittest.TestCase):
     def test_converts_2_to_II(self):
         self.assertEqual(convert_to_numerals(2), 'II')
 
+    def test_converts_3_to_III(self):
+        self.assertEqual(convert_to_numerals(3), 'III')
+
+
+
+    
+
 ################################################
 
 def convert_to_numerals(number):
-    return 'I'  
+    return 'I' * number
 
 if __name__ == '__main__':
     unittest.main()
