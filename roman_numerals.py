@@ -11,7 +11,8 @@ class TestRomanNumerals(unittest.TestCase):
     def test_converts_3_to_III(self):
         self.assertEqual(convert_to_numerals(3), 'III')
 
-
+    def test_converts_4_to_IV(self):
+        self.assertEqual(convert_to_numerals(4), 'IV')
 
     
 
